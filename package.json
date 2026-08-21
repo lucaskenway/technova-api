@@ -1,12 +1,21 @@
 {
   "name": "technova-api",
   "version": "1.0.0",
-  "description": "API de gerenciamento de pedidos da TechNova",
+  "description": "API REST de gerenciamento de tarefas",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
   },
   "dependencies": {
-    "express": "4.18.2"
+    "express": "4.18.2",
+    "pg": "8.11.3",
+    "dotenv": "16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   }
 }
